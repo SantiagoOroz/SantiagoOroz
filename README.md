@@ -72,4 +72,8 @@
 <a href="https://github.com/SantiagoOroz/the-minecraft-server-admin"><img src="assets/proj-minecraft.svg" alt="Minecraft Admin: Juego de gestión de recursos donde dirigís un servidor y su equipo." width="272"></a>
 <a href="https://github.com/CristianCouto/eldoradosrl.github.io"><img src="assets/proj-guia.svg" alt="Guía El Dorado: Guía de usuario del asistente técnico, publicada como web. En equipo." width="272"></a>
 <a href="https://github.com/SantiagoOroz/SantiagoOroz.github.io"><img src="assets/proj-portfolio.svg" alt="Portfolio: Mi sitio: casos reales, stack y trayectoria. Hecho a mano." width="272"></a>
+<a href="https://github.com/SantiagoOroz/parcialario"><img src="assets/proj-parcialario.svg" alt="Parcialario: Juego para estudiar para parciales, con repaso espaciado." width="272"></a>
+<a href="https://github.com/SantiagoOroz/revisor-publis-bot"><img src="assets/proj-revisor.svg" alt="Revisor de publis: Bot de Telegram que ordena lo que guardás y avisa de las fechas." width="272"></a>
+<a href="https://github.com/SantiagoOroz/teleprompter-lateral"><img src="assets/proj-tele.svg" alt="Teleprompter lateral: Para leer el guion mirando a cámara. En el navegador y en Android." width="272"></a>
+<a href="https://github.com/SantiagoOroz/investigaciones"><img src="assets/proj-invest.svg" alt="Investigaciones: Becas, cursos, hackatones, game jams y APIs de IA, con sus fuentes." width="272"></a>
 </p>
