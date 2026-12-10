@@ -22,11 +22,11 @@
 <a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=opencv" alt="OpenCV" title="OpenCV" width="44"></a>
 <a href="https://santiagooroz.github.io/"><img src="https://go-skill-icons.vercel.app/api/icons?i=langchain" alt="LangChain" title="LangChain" width="44"></a>
 <a href="https://santiagooroz.github.io/"><img src="https://go-skill-icons.vercel.app/api/icons?i=gemini" alt="Gemini" title="Gemini" width="44"></a>
-<a href="https://santiagooroz.github.io/"><img src="https://go-skill-icons.vercel.app/api/icons?i=claude" alt="Claude" title="Claude" width="44"></a><br>
+<a href="https://santiagooroz.github.io/"><img src="https://go-skill-icons.vercel.app/api/icons?i=claude" alt="Claude" title="Claude" width="44"></a>
 <a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=html" alt="HTML" title="HTML" width="44"></a>
 <a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=css" alt="CSS" title="CSS" width="44"></a>
 <a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" width="44"></a>
-<a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" width="44"></a>
+<a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" width="44"></a><br>
 <a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=react" alt="React" title="React" width="44"></a>
 <a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=astro" alt="Astro" title="Astro" width="44"></a>
 <a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" title="Tailwind CSS" width="44"></a>
@@ -34,15 +34,15 @@
 <a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" width="44"></a>
 <a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=express" alt="Express" title="Express" width="44"></a>
 <a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=flask" alt="Flask" title="Flask" width="44"></a>
-<a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" title="FastAPI" width="44"></a><br>
+<a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" title="FastAPI" width="44"></a>
 <a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=kotlin" alt="Kotlin" title="Kotlin" width="44"></a>
 <a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" title="Android Studio" width="44"></a>
 <a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" title="Flutter" width="44"></a>
 <a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=dart" alt="Dart" title="Dart" width="44"></a>
-<a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=godot" alt="Godot" title="Godot" width="44"></a>
+<a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=godot" alt="Godot" title="Godot" width="44"></a><br>
 <a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB" title="MongoDB" width="44"></a>
 <a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=sqlite" alt="SQLite" title="SQLite" width="44"></a>
-<a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" title="Firebase" width="44"></a><br>
+<a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=firebase" alt="Firebase" title="Firebase" width="44"></a>
 <a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=linux" alt="Linux" title="Linux" width="44"></a>
 <a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=bash" alt="Bash" title="Bash" width="44"></a>
 <a href="https://santiagooroz.github.io/"><img src="https://skillicons.dev/icons?i=powershell" alt="PowerShell" title="PowerShell" width="44"></a>
@@ -75,6 +75,6 @@
 <a href="https://github.com/SantiagoOroz/parcialario"><img src="assets/proj-parcialario-1d796b.svg" alt="Parcialario: Juego para estudiar para parciales, con repaso espaciado." width="272"></a>
 <a href="https://github.com/SantiagoOroz/revisor-publis-bot"><img src="assets/proj-revisor-96f435.svg" alt="Revi: Bot de Telegram que ordena lo que guardás y avisa de las fechas." width="272"></a>
 <a href="https://github.com/SantiagoOroz/teleprompter-lateral"><img src="assets/proj-tele-398e9f.svg" alt="Teleprompter lateral: Para leer el guion mirando a cámara. En el navegador y en Android." width="272"></a>
-<a href="https://github.com/SantiagoOroz/ere"><img src="assets/proj-ere-f3ba11.svg" alt="ere: Detecta errores de tu pronunciación y cómo corregirla. Todo local." width="272"></a>
+<a href="https://github.com/SantiagoOroz/ere"><img src="assets/proj-ere-f2b79d.svg" alt="ere: Detecta errores de tu pronunciación y cómo corregirla. Todo local." width="272"></a>
 <a href="https://github.com/SantiagoOroz/investigaciones"><img src="assets/proj-invest-2c4756.svg" alt="Investigaciones: Becas, cursos, hackatones, game jams y APIs de IA, con sus fuentes." width="272"></a>
 </p>
