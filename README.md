@@ -58,18 +58,18 @@
 ### Proyectos
 
 <p align="center">
-<a href="https://github.com/SantiagoOroz/cotorra"><img src="assets/repo-cotorra.svg" alt="Cotorra: Subtítulos y traducción en vivo para conferencias. US$0,31 por hora." width="272"></a>
-<a href="https://github.com/SantiagoOroz/centinela"><img src="assets/repo-centinela.svg" alt="Centinela: Cámaras trampa y fotos de vecinos para un mapa vivo de jaurías." width="272"></a>
-<a href="https://github.com/SantiagoOroz/TabbitHop"><img src="assets/repo-tabbithop.svg" alt="TabbitHop: Profe de guitarra que escucha mientras tocás y marca qué practicar." width="272"></a>
-<a href="https://github.com/SantiagoOroz/Equipo1-PP2-ElDorado-2C-2025"><img src="assets/repo-eldorado.svg" alt="El Dorado RAG: Responde con los documentos de la empresa usando un LLM local." width="272"></a>
-<a href="https://github.com/SantiagoOroz/IAthon-RG-G9"><img src="assets/repo-optivision.svg" alt="OptiVision: Una cámara cuida la postura, controla calidad y avisa al supervisor." width="272"></a>
-<a href="https://github.com/SantiagoOroz/PrintExperts"><img src="assets/repo-print.svg" alt="Print Intelligence: Sistema experto que diagnostica impresoras y explica por qué." width="272"></a>
-<a href="https://github.com/SantiagoOroz/EquipoPP1-NEWSAN1-2C2024"><img src="assets/repo-newsan.svg" alt="Newsan BI: Tablero de riesgo ergonómico en planta, con su pipeline de datos." width="272"></a>
-<a href="https://github.com/SantiagoOroz/AXIS-IBM_DevDay_AIDemystifiedHackathon"><img src="assets/repo-axis.svg" alt="AXIS: Agentes que controlan que facturas y correos cumplan los contratos." width="272"></a>
-<a href="https://github.com/SantiagoOroz/AA-SantiagoOroz-PredHOT"><img src="assets/repo-hotel.svg" alt="PredHOT: Predice la ocupación hotelera con clima, transporte y temporada." width="272"></a>
-<a href="https://github.com/SantiagoOroz/agente-ventas-laburen"><img src="assets/repo-ventas.svg" alt="Agente de ventas: Vende por WhatsApp: busca productos y arma el carrito conversando." width="272"></a>
-<a href="https://github.com/geroo03/hermanosJ-ITBA"><img src="assets/repo-jota.svg" alt="Hermanos Jota: Tienda online con carrito, cuentas y pedidos. Proyecto ITBA en equipo." width="272"></a>
-<a href="https://github.com/SantiagoOroz/the-minecraft-server-admin"><img src="assets/repo-minecraft.svg" alt="Minecraft Admin: Juego de gestión de recursos donde dirigís un servidor y su equipo." width="272"></a>
-<a href="https://github.com/CristianCouto/eldoradosrl.github.io"><img src="assets/repo-guia.svg" alt="Guía El Dorado: Guía de usuario del asistente técnico, publicada como web. En equipo." width="272"></a>
-<a href="https://github.com/SantiagoOroz/SantiagoOroz.github.io"><img src="assets/repo-portfolio.svg" alt="Portfolio: Mi sitio: casos reales, stack y trayectoria. Hecho a mano." width="272"></a>
+<a href="https://github.com/SantiagoOroz/cotorra"><img src="assets/proj-cotorra.svg" alt="Cotorra: Subtítulos y traducción en vivo para conferencias. US$0,31 por hora." width="272"></a>
+<a href="https://github.com/SantiagoOroz/centinela"><img src="assets/proj-centinela.svg" alt="Centinela: Cámaras trampa y fotos de vecinos para un mapa vivo de jaurías." width="272"></a>
+<a href="https://github.com/SantiagoOroz/TabbitHop"><img src="assets/proj-tabbithop.svg" alt="TabbitHop: Profe de guitarra que escucha mientras tocás y marca qué practicar." width="272"></a>
+<a href="https://github.com/SantiagoOroz/Equipo1-PP2-ElDorado-2C-2025"><img src="assets/proj-eldorado.svg" alt="El Dorado RAG: Responde con los documentos de la empresa usando un LLM local." width="272"></a>
+<a href="https://github.com/SantiagoOroz/IAthon-RG-G9"><img src="assets/proj-optivision.svg" alt="OptiVision: Una cámara cuida la postura, controla calidad y avisa al supervisor." width="272"></a>
+<a href="https://github.com/SantiagoOroz/PrintExperts"><img src="assets/proj-print.svg" alt="Print Intelligence: Sistema experto que diagnostica impresoras y explica por qué." width="272"></a>
+<a href="https://github.com/SantiagoOroz/EquipoPP1-NEWSAN1-2C2024"><img src="assets/proj-newsan.svg" alt="Newsan BI: Tablero de riesgo ergonómico en planta, con su pipeline de datos." width="272"></a>
+<a href="https://github.com/SantiagoOroz/AXIS-IBM_DevDay_AIDemystifiedHackathon"><img src="assets/proj-axis.svg" alt="AXIS: Agentes que controlan que facturas y correos cumplan los contratos." width="272"></a>
+<a href="https://github.com/SantiagoOroz/AA-SantiagoOroz-PredHOT"><img src="assets/proj-hotel.svg" alt="PredHOT: Predice la ocupación hotelera con clima, transporte y temporada." width="272"></a>
+<a href="https://github.com/SantiagoOroz/agente-ventas-laburen"><img src="assets/proj-ventas.svg" alt="Agente de ventas: Vende por WhatsApp: busca productos y arma el carrito conversando." width="272"></a>
+<a href="https://github.com/geroo03/hermanosJ-ITBA"><img src="assets/proj-jota.svg" alt="Hermanos Jota: Tienda online con carrito, cuentas y pedidos. Proyecto ITBA en equipo." width="272"></a>
+<a href="https://github.com/SantiagoOroz/the-minecraft-server-admin"><img src="assets/proj-minecraft.svg" alt="Minecraft Admin: Juego de gestión de recursos donde dirigís un servidor y su equipo." width="272"></a>
+<a href="https://github.com/CristianCouto/eldoradosrl.github.io"><img src="assets/proj-guia.svg" alt="Guía El Dorado: Guía de usuario del asistente técnico, publicada como web. En equipo." width="272"></a>
+<a href="https://github.com/SantiagoOroz/SantiagoOroz.github.io"><img src="assets/proj-portfolio.svg" alt="Portfolio: Mi sitio: casos reales, stack y trayectoria. Hecho a mano." width="272"></a>
 </p>
