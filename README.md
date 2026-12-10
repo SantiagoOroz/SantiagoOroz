@@ -67,7 +67,7 @@
 <a href="https://github.com/SantiagoOroz/EquipoPP1-NEWSAN1-2C2024"><img src="assets/proj-newsan-9cc36c.svg" alt="Newsan BI: Tablero de riesgo ergonómico en planta, con su pipeline de datos." width="272"></a>
 <a href="https://github.com/SantiagoOroz/AXIS-IBM_DevDay_AIDemystifiedHackathon"><img src="assets/proj-axis-2b4229.svg" alt="AXIS: Agentes que controlan que facturas y correos cumplan los contratos." width="272"></a>
 <a href="https://github.com/SantiagoOroz/AA-SantiagoOroz-PredHOT"><img src="assets/proj-hotel-a06d4f.svg" alt="PredHOT: Predice la ocupación hotelera con clima, transporte y temporada." width="272"></a>
-<a href="https://github.com/SantiagoOroz/agente-ventas-laburen"><img src="assets/proj-ventas-ece73a.svg" alt="Agente de ventas: Hecho con laburen.com: vende por WhatsApp y arma el carrito." width="272"></a>
+<a href="https://github.com/SantiagoOroz/agente-ventas-laburen"><img src="assets/proj-ventas-974649.svg" alt="Agente de ventas: Vende por WhatsApp: busca productos y arma el carrito conversando." width="272"></a>
 <a href="https://github.com/geroo03/hermanosJ-ITBA"><img src="assets/proj-jota-8e6938.svg" alt="Hermanos Jota: Tienda online con carrito, cuentas y pedidos. Proyecto ITBA en equipo." width="272"></a>
 <a href="https://github.com/SantiagoOroz/the-minecraft-server-admin"><img src="assets/proj-minecraft-960b55.svg" alt="Minecraft Admin: Juego de gestión de recursos donde dirigís un servidor y su equipo." width="272"></a>
 <a href="https://github.com/CristianCouto/eldoradosrl.github.io"><img src="assets/proj-guia-f376c4.svg" alt="Guía El Dorado: Guía de usuario del asistente técnico, publicada como web. En equipo." width="272"></a>
