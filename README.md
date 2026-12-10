@@ -7,8 +7,8 @@
 ### Organizaciones
 
 <p align="center">
-<a href="https://aidaasistente.com/"><img src="assets/card-aida.svg" alt="AIDA, cofundador" width="414"></a>
-<a href="https://www.techdelfuego.com/"><img src="assets/card-tdf.svg" alt="Tech del Fuego, ingeniero de IA" width="414"></a>
+<a href="https://aidaasistente.com/"><img src="assets/card-aida.svg" alt="AIDA, cofundador" width="405"></a>
+<a href="https://www.techdelfuego.com/"><img src="assets/card-tdf.svg" alt="Tech del Fuego, ingeniero de IA" width="405"></a>
 </p>
 
 ### Tecnologías
