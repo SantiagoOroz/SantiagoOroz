@@ -75,6 +75,6 @@
 <a href="https://github.com/SantiagoOroz/parcialario"><img src="assets/proj-parcialario-1d796b.svg" alt="Parcialario: Juego para estudiar para parciales, con repaso espaciado." width="272"></a>
 <a href="https://github.com/SantiagoOroz/revisor-publis-bot"><img src="assets/proj-revisor-96f435.svg" alt="Revi: Bot de Telegram que ordena lo que guardás y avisa de las fechas." width="272"></a>
 <a href="https://github.com/SantiagoOroz/teleprompter-lateral"><img src="assets/proj-tele-398e9f.svg" alt="Teleprompter lateral: Para leer el guion mirando a cámara. En el navegador y en Android." width="272"></a>
-<a href="https://github.com/SantiagoOroz/ere"><img src="assets/proj-ere-f3ba11.svg" alt="ere: Detecta los errores de tu pronunciación y cómo corregirla. Todo en local." width="272"></a>
+<a href="https://github.com/SantiagoOroz/ere"><img src="assets/proj-ere-f3ba11.svg" alt="ere: Detecta errores de tu pronunciación y cómo corregirla. Todo local." width="272"></a>
 <a href="https://github.com/SantiagoOroz/investigaciones"><img src="assets/proj-invest-2c4756.svg" alt="Investigaciones: Becas, cursos, hackatones, game jams y APIs de IA, con sus fuentes." width="272"></a>
 </p>
